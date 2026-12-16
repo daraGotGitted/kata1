@@ -1,3 +1,3 @@
 package ulpgc.software;
 
-public record Person(int id, String name) {}
+public record Person(int id, String name, int age) {}
